@@ -1,0 +1,65 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:blyg="https://blygger.org/ns/0.1" xmlns:dc="http://purl.org/dc/elements/1.1/">
+  <channel>
+    <title>HungryBreadElevator</title>
+    <link>https://hungrybreadelevator.pages.dev/blyg/</link>
+    <description>Fragments, revised in public.</description>
+    <lastBuildDate>Fri, 16 Oct 2026 01:27:20 GMT</lastBuildDate>
+    <blyg:level>1</blyg:level>
+    <blyg:manifest>https://hungrybreadelevator.pages.dev/blyg/blyg.json</blyg:manifest>
+    <item>
+      <guid isPermaLink="false">blyg:0s1r92c8796c7x3x95dkrjhfqn:v1</guid>
+      <link>https://hungrybreadelevator.pages.dev/blyg/t/0s1r92c8796c7x3x95dkrjhfqn/</link>
+      <title>Hello Thicket Thread</title>
+      <description><![CDATA[<h1>Hello Thicket Thread</h1>
+
+<blockquote class="blyg-transclusion" data-blyg-id="4sdvd5x3syvna9z62c4bcx1dg8" data-blyg-version="1">
+<p>Skipping straight over elderblogging and into eldritch blogging.
+This process was so easy to set up, it's practically idiot-proof.
+Proof of idiot.</p>
+
+</blockquote>
+<blockquote class="blyg-transclusion" data-blyg-id="58aqgjfjnz0w35x96k7evav38y" data-blyg-version="1">
+<p>Hello Thicket!</p>
+
+</blockquote>]]></description>
+      <pubDate>Fri, 16 Oct 2026 01:27:20 GMT</pubDate>
+      <dc:creator>hungrybreadelevator</dc:creator>
+      <blyg:id>0s1r92c8796c7x3x95dkrjhfqn</blyg:id>
+      <blyg:kind>thread</blyg:kind>
+      <blyg:version>1</blyg:version>
+      <blyg:created>2026-10-16T01:27:20Z</blyg:created>
+      <blyg:item>https://hungrybreadelevator.pages.dev/blyg/items/0s1r92c8796c7x3x95dkrjhfqn.json</blyg:item>
+    </item>
+    <item>
+      <guid isPermaLink="false">blyg:4sdvd5x3syvna9z62c4bcx1dg8:v1</guid>
+      <link>https://hungrybreadelevator.pages.dev/blyg/f/4sdvd5x3syvna9z62c4bcx1dg8/</link>
+      <title>2026-1015-211754</title>
+      <description><![CDATA[<p>Skipping straight over elderblogging and into eldritch blogging.
+This process was so easy to set up, it's practically idiot-proof.
+Proof of idiot.</p>
+]]></description>
+      <pubDate>Fri, 16 Oct 2026 01:19:44 GMT</pubDate>
+      <dc:creator>hungrybreadelevator</dc:creator>
+      <blyg:id>4sdvd5x3syvna9z62c4bcx1dg8</blyg:id>
+      <blyg:kind>fragment</blyg:kind>
+      <blyg:version>1</blyg:version>
+      <blyg:created>2026-10-16T01:19:44Z</blyg:created>
+      <blyg:item>https://hungrybreadelevator.pages.dev/blyg/items/4sdvd5x3syvna9z62c4bcx1dg8.json</blyg:item>
+    </item>
+    <item>
+      <guid isPermaLink="false">blyg:58aqgjfjnz0w35x96k7evav38y:v1</guid>
+      <link>https://hungrybreadelevator.pages.dev/blyg/f/58aqgjfjnz0w35x96k7evav38y/</link>
+      <title>2026-1015-183428</title>
+      <description><![CDATA[<p>Hello Thicket!</p>
+]]></description>
+      <pubDate>Fri, 16 Oct 2026 01:10:01 GMT</pubDate>
+      <dc:creator>hungrybreadelevator</dc:creator>
+      <blyg:id>58aqgjfjnz0w35x96k7evav38y</blyg:id>
+      <blyg:kind>fragment</blyg:kind>
+      <blyg:version>1</blyg:version>
+      <blyg:created>2026-10-16T01:10:01Z</blyg:created>
+      <blyg:item>https://hungrybreadelevator.pages.dev/blyg/items/58aqgjfjnz0w35x96k7evav38y.json</blyg:item>
+    </item>
+  </channel>
+</rss>
